@@ -8,6 +8,8 @@
 <br>• <a href="https://github.com/smritiramakrishnan/Boggle#readme"> Boggle</a> </br>
 • <a href="https://github.com/smritiramakrishnan/Blackjack#readme"> Blackjack</a>
 <br>• <a href="https://github.com/smritiramakrishnan/AI-Inspirit#readme"> AI Inspirit Scholars Program</a></br>
+• <a href="https://github.com/smritiramakrishnan/Corrfunc-Research/blob/main/README.md"> Corrfunc Research</a>
+
 <h2>💻 Coding Languages </h2>
 • 4 years of Java experience
 <br>• 2 year of Python experience</br>
