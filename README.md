@@ -4,24 +4,28 @@
 <br> • Graduating Class: 2028 </br>
 • Computer Science Major and Physics Minor
 <h2>💻 Coding Projects</h2>
-• <a href="https://github.com/smritiramakrishnan/Huffman-Compression#readme"> Huffman Compression</a>
-<br>• <a href="https://github.com/smritiramakrishnan/Boggle#readme"> Boggle</a> </br>
-• <a href="https://github.com/smritiramakrishnan/Blackjack#readme"> Blackjack</a>
-<br>• <a href="https://github.com/smritiramakrishnan/AI-Inspirit#readme"> AI Inspirit Scholars Program</a></br>
 • <a href="https://github.com/smritiramakrishnan/Corrfunc-Research/blob/main/README.md"> Corrfunc Research</a>
+<br>• <a href="https://github.com/smritiramakrishnan/AI-Inspirit#readme"> AI Inspirit Scholars Program</a></br>
+• <a href="https://github.com/smritiramakrishnan/Blackjack#readme"> Blackjack</a>
+<br>• <a href="https://github.com/smritiramakrishnan/Boggle#readme"> Boggle</a> </br>
+• <a href="https://github.com/smritiramakrishnan/Huffman-Compression#readme"> Huffman Compression</a>
 
 <h2>💻 Coding Languages </h2>
-• 4 years of Java experience
-<br>• 2 year of Python experience</br>
-• Basic HTML
+• 7 year of Python experience
+<br>• 6 years of Java experience</br>
+• 1 year of Fortran experience
+<br>• Basic C++
 <br> • Basic Javascript </br>
-• Basic Perl
+<br>• Basic HTML
 <h2>💻 Coding Classes and Experience </h2>
 • Principles of Computer Science II
 <br>• Data Structures</br>
-• Linear Algebra
-<br>• Computer Organization</br>
+• Computer Organization
+<br>• Algorithms</br>
 • Discrete Computational Structures
-<br>• Statistics</br>
+<br>• Networks and Distributed Systems</br>
+• Statistics
+<br>• Linear Algebra</br>
+
 <h2>💻 Leadership </h2>
 • <a href="https://github.com/smritiramakrishnan/YTT#readme"> Yoga Teacher </a>
